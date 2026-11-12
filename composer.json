@@ -2,10 +2,10 @@
     "name": "verdient/hyperf3-feishu-bot-alertor",
     "type": "library",
     "require": {
-        "hyperf/config": "^3.1",
-        "verdient/hyperf3-exception": "^2.0",
-        "verdient/hyperf3-feishu-bot": "^2.0",
-        "verdient/hyperf3-struct": "^2.0"
+        "hyperf/config": "^3.2",
+        "verdient/hyperf3-exception": "^2.1",
+        "verdient/hyperf3-feishu-bot": "^2.1",
+        "verdient/hyperf3-struct": "^2.1"
     },
     "autoload": {
         "psr-4": {
