@@ -3,9 +3,9 @@
     "type": "library",
     "require": {
         "hyperf/config": "^3.2",
-        "verdient/hyperf3-exception": "^2.1",
-        "verdient/hyperf3-feishu-bot": "^2.1",
-        "verdient/hyperf3-struct": "^2.1"
+        "verdient/hyperf3-exception": "^3.2",
+        "verdient/hyperf3-feishu-bot": "^3.2",
+        "verdient/hyperf3-struct": "^3.2"
     },
     "autoload": {
         "psr-4": {
